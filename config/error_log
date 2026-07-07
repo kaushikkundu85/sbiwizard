@@ -1,0 +1,316 @@
+[03-Mar-2025 22:24:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/mail.php on line 19
+[28-Jul-2025 10:07:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/database.php on line 18
+[28-Jul-2025 10:07:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/mail.php on line 19
+[28-Jul-2025 10:07:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/services.php on line 18
+[31-Jul-2025 10:48:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/database.php on line 18
+[31-Jul-2025 10:48:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/database.php on line 18
+[31-Jul-2025 10:48:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/database.php on line 18
+[02-Aug-2025 05:59:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/database.php on line 18
+[02-Aug-2025 05:59:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/mail.php on line 19
+[02-Aug-2025 05:59:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/services.php on line 18
+[08-Aug-2025 09:25:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/database.php on line 18
+[08-Aug-2025 09:25:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/database.php on line 18
+[08-Aug-2025 09:25:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/database.php on line 18
+[08-Aug-2025 09:26:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/app.php on line 16
+[08-Aug-2025 09:27:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/app.php on line 16
+[08-Aug-2025 09:27:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/app.php on line 16
+[10-Aug-2025 00:52:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/database.php on line 18
+[10-Aug-2025 00:52:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/app.php on line 16
+[10-Aug-2025 03:00:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/database.php on line 18
+[10-Aug-2025 03:01:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/app.php on line 16
+[10-Aug-2025 12:56:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/services.php on line 18
+[10-Aug-2025 12:56:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/services.php on line 18
+[10-Aug-2025 12:57:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/database.php on line 18
+[11-Aug-2025 01:44:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/app.php on line 16
+[11-Aug-2025 01:44:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/cache.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/cache.php on line 21
+[11-Aug-2025 01:45:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/database.php on line 18
+[11-Aug-2025 01:45:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/mail.php on line 19
+[12-Aug-2025 12:59:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/app.php on line 16
+[12-Aug-2025 12:59:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/mail.php on line 19
+[12-Aug-2025 12:59:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/queue.php on line 16
+[12-Aug-2025 12:59:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/sbiwizar/public_html/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/view.php on line 17
+[12-Aug-2025 12:59:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/filesystems.php on line 16
+[12-Aug-2025 12:59:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/broadcasting.php on line 18
+[18-Aug-2025 02:05:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/database.php on line 18
+[24-Aug-2025 05:04:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/database.php on line 18
+[04-Sep-2025 06:40:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/services.php on line 18
+[04-Sep-2025 06:40:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/broadcasting.php on line 18
+[04-Sep-2025 06:40:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/queue.php on line 16
+[04-Sep-2025 06:41:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/database.php on line 18
+[04-Sep-2025 06:41:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/filesystems.php on line 16
+[04-Sep-2025 06:41:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/cache.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/cache.php on line 21
+[09-Sep-2025 00:00:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/queue.php on line 16
+[12-Sep-2025 00:30:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/queue.php on line 16
+[12-Sep-2025 00:30:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/broadcasting.php on line 18
+[21-Sep-2025 05:00:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/mail.php on line 19
+[21-Sep-2025 05:00:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/app.php on line 16
+[21-Sep-2025 05:00:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/services.php on line 18
+[21-Sep-2025 05:00:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/database.php on line 18
+[22-Sep-2025 04:28:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/app.php on line 16
+[22-Sep-2025 04:28:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/queue.php on line 16
+[22-Sep-2025 04:28:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/services.php on line 18
+[30-Sep-2025 08:34:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/services.php on line 18
+[30-Sep-2025 08:34:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/database.php on line 18
+[19-Oct-2025 18:10:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/broadcasting.php on line 18
+[26-Oct-2025 06:20:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/broadcasting.php on line 18
+[26-Oct-2025 06:20:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/cache.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/cache.php on line 21
+[30-Oct-2025 05:35:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/sbiwizar/public_html/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/view.php on line 17
+[30-Oct-2025 05:35:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/services.php on line 18
+[09-Nov-2025 20:25:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/database.php on line 18
+[18-Nov-2025 05:21:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/mail.php on line 19
+[27-Nov-2025 05:22:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/app.php on line 16
+[27-Nov-2025 05:22:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/database.php on line 18
+[27-Nov-2025 05:22:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/mail.php on line 19
+[27-Nov-2025 05:22:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/services.php on line 18
+[27-Nov-2025 05:22:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/queue.php on line 16
+[27-Nov-2025 05:22:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/broadcasting.php on line 18
+[05-Dec-2025 14:35:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/mail.php on line 19
+[05-Dec-2025 14:36:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/database.php on line 18
+[05-Dec-2025 14:36:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/config/services.php on line 18
+[26-Mar-2026 22:31:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/project1.sbiwizards.com/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/project1.sbiwizards.com/config/services.php on line 18
+[01-Apr-2026 10:24:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/project1.sbiwizards.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/project1.sbiwizards.com/config/database.php on line 18
+[01-Apr-2026 10:24:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/project1.sbiwizards.com/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/project1.sbiwizards.com/config/mail.php on line 19
+[01-Apr-2026 10:24:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/project1.sbiwizards.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/project1.sbiwizards.com/config/app.php on line 16
+[01-Apr-2026 10:24:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/project1.sbiwizards.com/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/project1.sbiwizards.com/config/services.php on line 18
+[01-Apr-2026 10:27:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/project1.sbiwizards.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/project1.sbiwizards.com/config/database.php on line 18
+[01-Apr-2026 10:27:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/project1.sbiwizards.com/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/project1.sbiwizards.com/config/mail.php on line 19
+[01-Apr-2026 10:27:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/project1.sbiwizards.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/project1.sbiwizards.com/config/app.php on line 16
+[01-Apr-2026 10:27:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/project1.sbiwizards.com/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/project1.sbiwizards.com/config/services.php on line 18
+[01-Apr-2026 10:35:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/sbiwizar/public_html/project1.sbiwizards.com/config/cache.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/sbiwizar/public_html/project1.sbiwizards.com/config/cache.php on line 21
